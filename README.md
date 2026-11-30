@@ -174,7 +174,7 @@ $$
 d(P_1,P_2)=\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}
 $$
 
-Com as aberturas verticais $d_1$ e $d_2$ e a largura horizontal $d_h$:
+Com as aberturas verticais $`d_1`$ e $`d_2`$ e a largura horizontal $`d_h`$:
 
 $$
 \mathrm{EAR}=\frac{d_1+d_2}{2\,d_h}
@@ -188,7 +188,7 @@ $$
 
 ![Pontos de referência do olho](figuras/ear_pontos.png)
 
-*Figura 3 — Pontos de referência do olho: $d_1$ e $d_2$ são as aberturas verticais; $d_h$ é a largura horizontal.*
+*Figura 3 — Pontos de referência do olho: $`d_1`$ e $`d_2`$ são as aberturas verticais; $`d_h`$ é a largura horizontal.*
 
 ![Fluxograma do processamento facial](figuras/processamento_facial.png)
 
@@ -233,7 +233,7 @@ O segundo protótipo isolou o **MAX30102**, montado em protoboard e conectado ao
 
 ![Sinal PPG nos canais vermelho e infravermelho](figuras/sinal_ppg.png)
 
-*Figura 7 — Sinal PPG com as componentes AC e DC e o intervalo $\Delta t$ entre batimentos.*
+*Figura 7 — Sinal PPG com as componentes AC e DC e o intervalo $`\Delta t`$ entre batimentos.*
 
 ### Modelo matemático
 
@@ -245,7 +245,7 @@ R=\frac{AC_{\text{vermelho}}/DC_{\text{vermelho}}}{AC_{\text{infravermelho}}/DC_
 \mathrm{SpO_2}=a-bR
 $$
 
-Os coeficientes $a$ e $b$ vêm da calibração do fabricante; a equipe usou a implementação da biblioteca e comparou as leituras com a faixa considerada normal.
+Os coeficientes $`a`$ e $`b`$ vêm da calibração do fabricante; a equipe usou a implementação da biblioteca e comparou as leituras com a faixa considerada normal.
 
 ### Registro das atividades
 
@@ -280,7 +280,7 @@ Outubro integrou os dois canais em um sistema embarcado único: Raspberry Pi 4, 
 
 | Parâmetro | Valor / definição |
 |---|---|
-| Limiar do EAR | $\mathrm{EAR} < 0{,}52$ |
+| Limiar do EAR | $`\mathrm{EAR} < 0{,}52`$ |
 | Critério temporal | 15 quadros consecutivos abaixo do limiar |
 | Taxa de referência | ~10 FPS (equivalente a 1,5 s) |
 | Faixa de alerta para BPM | abaixo de 50 ou acima de 120 BPM |
